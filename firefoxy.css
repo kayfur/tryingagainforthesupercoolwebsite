@@ -27,7 +27,7 @@ a {
     color: yellow;
     text-decoration:none;
     justify-self:center;
-        transition: font-size 1s, color .3s, background 3s;
+        transition: font-size 1s, color .3s, background .3s;
     position: static;
 }
 a:visited {
